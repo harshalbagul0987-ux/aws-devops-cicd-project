@@ -247,3 +247,6 @@ The alarm sends an email notification when EC2 memory usage exceeds the configur
 - Early detection of high memory usage.
 - Email alerts through Amazon SNS.
 - Centralized monitoring through CloudWatch Dashboard.
+
+## Production Server
+The Flask application runs using Gunicorn inside Docker.
